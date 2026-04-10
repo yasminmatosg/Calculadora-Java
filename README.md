@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/013d4a67-d9d8-40e0-9100-b38c6f9e45cc" alt="Banner Calculadora Java" width="100%">
+</p>
 
 ## ⚙️ Calculadora em Java
 
